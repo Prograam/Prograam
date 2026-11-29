@@ -1,14 +1,14 @@
 MONO="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace"
 SANS="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
-BG,PANEL,LINE,TXT,DIM="#0B1020","#121A30","#26324F","#E6EDF7","#8C9AB8"
-G,C,V,A="#3DDC97","#4CC9F0","#A78BFA","#FFB454"
+BG,PANEL,LINE,TXT,DIM="#FBFAFF","#F0EDFF","#E4E1F5","#1D1B3A","#5C5A7E"
+G,C,V,A="#12A66B","#5B3DF5","#5B3DF5","#1D1B3A"
 def t(x,y,s,size=14,fill=TXT,font=MONO,extra=""):
     return f'<text x="{x}" y="{y}" font-family="{font}" font-size="{size}" fill="{fill}" {extra}>{s}</text>'
 def svg(w,h,label,body,css=""):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{label}">
 <style>{css}
 @media (prefers-reduced-motion: reduce){{*{{animation:none!important}}}}</style>
-<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="16" fill="{BG}" stroke="{LINE}"/>
+<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="16" fill="{BG}" stroke="{TXT}"/>
 {body}
 </svg>'''
 
@@ -18,14 +18,14 @@ css='''.in{animation:in .6s ease both}@keyframes in{from{opacity:0;transform:tra
 .flow{stroke-dasharray:6 8;animation:fl 1s linear infinite}@keyframes fl{to{stroke-dashoffset:-14}}
 .glow{animation:gl 6s ease-in-out infinite}@keyframes gl{0%,100%{stroke-opacity:.25}12%{stroke-opacity:1}30%{stroke-opacity:.25}}'''
 b=f'<path d="M1 44H899" stroke="{LINE}"/>'
-for i,c in enumerate(["#FF5F57","#FEBC2E","#28C840"]): b+=f'<circle cx="{26+i*20}" cy="23" r="6" fill="{c}"/>'
+for i,c in enumerate(["#5B3DF5","#FFD84D","#12A66B"]): b+=f'<circle cx="{26+i*20}" cy="23" r="6" fill="{c}"/>'
 b+=t(450,28,"rohan@prograam: ~/profile",13,DIM,extra='text-anchor="middle"')
 b+=f'<g class="in">{t(40,84,"$ whoami",15,G)}</g>'
 b+=f'<g class="in" style="animation-delay:.3s">{t(38,138,"Rohan Sahu",48,TXT,SANS,"font-weight=\"800\"")}</g>'
 b+=f'<g class="in" style="animation-delay:.6s">{t(40,172,"Full Stack Developer  ·  Test Automation  ·  CI/CD",17,C)}</g>'
 b+=f'<g class="in" style="animation-delay:.9s">{t(40,200,"I build it, I test it, I automate the way it ships.",16,DIM,SANS)}</g>'
-b+=f'<rect class="cur" x="382" y="186" width="9" height="17" fill="{G}"/>'
-b+=f'<path class="flow" d="M130 270H770" stroke="{G}" stroke-width="2" fill="none"/>'
+b+=f'<rect class="cur" x="382" y="186" width="9" height="17" fill="{C}"/>'
+b+=f'<path class="flow" d="M130 270H770" stroke="{C}" stroke-width="2" fill="none"/>'
 for i,(n,s,c) in enumerate([("CODE","React · Node",C),("TEST","Playwright",V),("BUILD","Docker",A),("SHIP","GH Actions",G)]):
     x=40+i*220
     b+=f'<rect x="{x}" y="240" width="160" height="62" rx="12" fill="{PANEL}"/><rect class="glow" style="animation-delay:{i*1.5}s" x="{x}" y="240" width="160" height="62" rx="12" fill="none" stroke="{c}" stroke-width="2"/>'
@@ -35,7 +35,7 @@ open("assets/hero.svg","w").write(svg(900,330,"Rohan Sahu, Full Stack Developer.
 # PROJECT CARDS
 css='.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}'
 def card(file,name,sub,lines,metric,mlabel,tags,c):
-    b=f'<rect x="24" y="1" width="80" height="4" fill="{c}"/><circle class="p" cx="404" cy="40" r="5" fill="{c}"/>'
+    b=f'<rect x="24" y="1" width="80" height="4" fill="#FFD84D"/><circle class="p" cx="404" cy="40" r="5" fill="#FFD84D"/>'
     b+=t(24,48,name,25,TXT,SANS,'font-weight="800"')+t(24,73,sub,13,c)
     for i,l in enumerate(lines): b+=t(24,106+i*21,l,14,DIM,SANS)
     b+=f'<rect x="24" y="162" width="392" height="62" rx="10" fill="{PANEL}"/>'

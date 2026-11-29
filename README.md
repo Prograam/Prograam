@@ -4,10 +4,10 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logoColor=4CC9F0)](https://linkedin.com/in/rohan-sahu-13a785218)
-[![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prograam)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0B1020?style=for-the-badge&logo=leetcode&logoColor=FFB454)](https://leetcode.com/u/rohansahu30238/)
-[![Email](https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=3DDC97)](mailto:Rohansahu30238@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1D1B3A?style=for-the-badge&logoColor=FFD84D)](https://linkedin.com/in/rohan-sahu-13a785218)
+[![GitHub](https://img.shields.io/badge/GitHub-1D1B3A?style=for-the-badge&logo=github&logoColor=FFD84D)](https://github.com/Prograam)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1D1B3A?style=for-the-badge&logo=leetcode&logoColor=FFD84D)](https://leetcode.com/u/rohansahu30238/)
+[![Email](https://img.shields.io/badge/Email-1D1B3A?style=for-the-badge&logo=gmail&logoColor=FFD84D)](mailto:Rohansahu30238@gmail.com)
 
 </div>
 
@@ -38,6 +38,7 @@ const rohan = {
 <br/>
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#F0EDFF','primaryTextColor':'#1D1B3A','primaryBorderColor':'#5B3DF5','lineColor':'#5B3DF5','edgeLabelBackground':'#FBFAFF','tertiaryTextColor':'#1D1B3A'}}}%%
 flowchart LR
     U([Client]) -->|REST over HTTP| API[Node.js + Express]
     U <-->|Socket.IO / WebSocket| API
@@ -53,6 +54,7 @@ flowchart LR
 <br/>
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#F0EDFF','primaryTextColor':'#1D1B3A','primaryBorderColor':'#5B3DF5','lineColor':'#5B3DF5','edgeLabelBackground':'#FBFAFF','tertiaryTextColor':'#1D1B3A'}}}%%
 flowchart LR
     CLI([ScaffoldQA CLI]) --> F{Framework}
     F --> P[Playwright]
@@ -89,9 +91,9 @@ flowchart LR
 
 **Testing**<br/>
 
-![Playwright](https://img.shields.io/badge/Playwright-0B1020?style=for-the-badge)
-![Selenium](https://img.shields.io/badge/Selenium-0B1020?style=for-the-badge&logo=selenium&logoColor=43B02A)
-![Cypress](https://img.shields.io/badge/Cypress-0B1020?style=for-the-badge&logo=cypress&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-1D1B3A?style=for-the-badge)
+![Selenium](https://img.shields.io/badge/Selenium-1D1B3A?style=for-the-badge&logo=selenium&logoColor=FFD84D)
+![Cypress](https://img.shields.io/badge/Cypress-1D1B3A?style=for-the-badge&logo=cypress&logoColor=FFD84D)
 
 **Currently Exploring**<br/>
 <img src="https://skillicons.dev/icons?i=kubernetes,terraform" alt="Kubernetes, Terraform" />
