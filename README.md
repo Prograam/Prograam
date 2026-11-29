@@ -17,7 +17,7 @@ I'm a developer at **Cognizant** in Bengaluru. I build web applications with **R
 
 ```ts
 const rohan = {
-  role: "Full Stack Developer",
+  role: "AI Full Stack Developer",
   location: "Bengaluru, India",
   builds: ["responsive React UIs", "REST APIs", "real-time apps"],
   automates: ["builds", "tests", "deployments"],
