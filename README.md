@@ -1,63 +1,125 @@
-# Hi there 👋
+<div align="center">
 
-I'm a **Professional Developer** at an MNC with **6 months** of experience, passionate about building innovative solutions and continuously learning new technologies.
+<img src="./assets/hero.svg" width="100%" alt="Rohan Sahu, Full Stack Developer. Code, test, build, ship." />
 
----
+<br/>
 
-## 🛠 Tech Stack
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logoColor=4CC9F0)](https://linkedin.com/in/rohan-sahu-13a785218)
+[![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prograam)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0B1020?style=for-the-badge&logo=leetcode&logoColor=FFB454)](https://leetcode.com/u/rohansahu30238/)
+[![Email](https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=3DDC97)](mailto:Rohansahu30238@gmail.com)
 
-### Languages & Scripting
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+</div>
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
+## `01` About
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+I'm a developer at **Cognizant** in Bengaluru. I build web applications with **React and Node.js**, and I care about what happens after the code is written: **testing, pipelines and releases**.
 
-### Databases
-![NoSQL](https://img.shields.io/badge/NoSQL-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+```ts
+const rohan = {
+  role: "Full Stack Developer",
+  location: "Bengaluru, India",
+  builds: ["responsive React UIs", "REST APIs", "real-time apps"],
+  automates: ["builds", "tests", "deployments"],
+  exploring: ["Kubernetes", "Terraform"],
+};
+```
 
-### Real-time & Communication
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
+## `02` Featured Builds
 
-### DevOps & Tools (Exploring)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+<p align="center">
+  <a href="https://github.com/Prograam/ScaffoldQA-"><img src="./assets/scaffoldqa.svg" width="49%" alt="ScaffoldQA: a CLI that cuts QA environment setup from hours to minutes" /></a>
+  <a href="https://github.com/Prograam?tab=repositories"><img src="./assets/vidchatterx.svg" width="49%" alt="VidChatterX: real-time messaging, 50+ concurrent users, under 100 ms latency" /></a>
+</p>
 
----
+<details>
+<summary><b>🔍 Inside VidChatterX: how the pieces connect</b></summary>
 
-## 💼 Skills
+<br/>
 
-| Category | Technologies |
-|----------|--------------|
-| **Development** | Clean code, REST APIs, Agile/Scrum |
-| **Problem Solving** | Algorithms, Data structures, System design |
-| **Soft Skills** | Collaboration, Documentation, Code review |
+```mermaid
+flowchart LR
+    U([Client]) -->|REST over HTTP| API[Node.js + Express]
+    U <-->|Socket.IO / WebSocket| API
+    API --> AUTH[Auth and sessions]
+    API --> DB[(MongoDB)]
+```
 
----
+</details>
 
-## 📌 Current Focus
+<details>
+<summary><b>🧰 Inside ScaffoldQA: what it generates</b></summary>
 
-- 💼 Working as a professional developer at an MNC
-- 🔭 Building full-stack applications with React, Node.js & Express
-- 🌱 Exploring **DevOps** technologies — Docker, Kubernetes, Terraform
-- 💡 Deepening skills in Linux & shell scripting
+<br/>
 
----
+```mermaid
+flowchart LR
+    CLI([ScaffoldQA CLI]) --> F{Framework}
+    F --> P[Playwright]
+    F --> S[Selenium]
+    F --> C[Cypress]
+    CLI --> O[Folders, reporting, env config, CI/CD templates]
+    CLI --> D[Dependency install and boilerplate]
+```
 
-## 📫 Connect With Me
+</details>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yourhandle)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prograam)
+## `03` At Work
 
----
+- ⚛️ Build **reusable React components**: authentication, navigation, dashboard widgets, dynamic forms, data grids, modals and notifications
+- 🔌 Develop **REST APIs** with Node.js, Express and MongoDB
+- 🚀 Design and maintain **CI/CD pipelines** with GitHub Actions, Docker, Linux and Python
+- 🤝 Review code and ship with **Agile/Scrum** teams across development, staging and production
 
-*"Code is poetry written in logic."*
+## `04` Tech Stack
+
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,py,js,ts,html" alt="Java, Python, JavaScript, TypeScript, HTML5" />
+
+**Frontend and Backend**<br/>
+<img src="https://skillicons.dev/icons?i=react,redux,nodejs,express" alt="React, Redux, Node.js, Express" />
+
+**Databases**<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" alt="MongoDB, MySQL, PostgreSQL" />
+
+**DevOps and Tools**<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,jenkins,azure,git,linux,vscode" alt="AWS, Docker, GitHub Actions, Jenkins, Azure, Git, Linux, VS Code" />
+
+**Testing**<br/>
+
+![Playwright](https://img.shields.io/badge/Playwright-0B1020?style=for-the-badge)
+![Selenium](https://img.shields.io/badge/Selenium-0B1020?style=for-the-badge&logo=selenium&logoColor=43B02A)
+![Cypress](https://img.shields.io/badge/Cypress-0B1020?style=for-the-badge&logo=cypress&logoColor=white)
+
+**Currently Exploring**<br/>
+<img src="https://skillicons.dev/icons?i=kubernetes,terraform" alt="Kubernetes, Terraform" />
+
+</div>
+
+**Also:** SQL · SOQL · WebSockets · WebRTC · E2E, unit and integration testing · defect lifecycle management
+
+## `05` Milestones
+
+| 🧩 Problem Solving | ⭐ HackerRank | 🎓 Education |
+|:---:|:---:|:---:|
+| **350+** DSA problems on [LeetCode](https://leetcode.com/u/rohansahu30238/) | **5-Star** Problem Solving badge | **B.Tech CSE**, PSIT Kanpur<br/>2021–2025 · GPA 8.3/10 |
+
+**Certifications:** Context Engineering 101 · Generative AI Applied for Engineering
+
+## `06` Contribution Pipeline
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prograam/Prograam/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Prograam/Prograam/output/snake.svg" width="100%" alt="Animated snake moving through my GitHub contribution graph" />
+</picture>
+
+<br/>
+
+**Curious how this profile works?** The graphics are hand-written animated SVGs, and GitHub Actions redraws the snake daily.<br/>
+[Look through the source →](https://github.com/Prograam/Prograam)
+
+</div>
