@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Rohan Sahu, Full Stack Developer. Code, test, build, ship." />
+<img src="./assets/hero.svg" width="100%" alt="Rohan Sahu, AI Full Stack Developer. Code, test, build, ship." />
 
 <br/>
 
